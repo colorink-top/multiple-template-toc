@@ -39,7 +39,6 @@ const generatorTocHtmlFn = (outlines) => {
       `</a><span class="toc-item-page">${pageNum}</span></div>`,
     ]);
     return res.join("");
-    return ``;
   });
   return list.join("") + new Array(indent + 1).join("</ul>");
 };
