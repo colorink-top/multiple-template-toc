@@ -1,0 +1,38 @@
+.toc-container {
+  box-decoration-break: clone;
+}
+.toc-title {
+  text-align: center;
+  font-size: 40px;
+  font-weight: bolder;
+  padding-bottom: 2rem;
+  padding-top: 1rem;
+  text-transform: uppercase;
+}
+
+.toc-item-text {
+  border-bottom: 1px dotted;
+  clear: both;
+  white-space: break-spaces;
+}
+
+.toc-item-page {
+  float: right;
+}
+li {
+  list-style: none;
+  margin-top: 1em;
+  margin-bottom: 1em;
+}
+ul {
+  font-size: 14px;
+  font-weight: bold;
+  padding-left: 0em;
+}
+ul ul {
+  padding-left: 1em;
+  font-weight: normal;
+}
+a {
+  text-decoration: none;
+}
